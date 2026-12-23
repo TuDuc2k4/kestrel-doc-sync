@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import logging
+import re
 import sys
 
 from google import genai
@@ -73,7 +74,8 @@ def ask_optibot(
                     ],
                 ),
             )
-            return (response.text or "").strip()
+            text = (response.text or "").strip()
+            return _ensure_article_url_lines(text)
         except Exception as exc:
             last_exc = exc
             err_text = str(exc)
@@ -88,6 +90,37 @@ def ask_optibot(
 
     assert last_exc is not None
     raise last_exc
+
+
+def _ensure_article_url_lines(answer: str) -> str:
+    """Ensure article URLs cited by lighter fallback models use the canonical 'Article URL:' line format."""
+    if not answer or "Article URL:" in answer:
+        return answer
+
+    urls = re.findall(
+        r"https://support\.optisigns\.com/hc/en-us/articles/[^\s)\]>\"']+",
+        answer,
+    )
+    unique_urls: list[str] = []
+    for u in urls:
+        cleaned = u.rstrip(".,;")
+        if cleaned not in unique_urls:
+            unique_urls.append(cleaned)
+        if len(unique_urls) >= 3:
+            break
+
+    if not unique_urls:
+        return answer
+
+    # Strip trailing conversational "For more details, see..." line if it duplicates the citation URL
+    trimmed = re.sub(
+        r"\n+(?:For more (?:details|information)|See|Read more)[^\n]*https://support\.optisigns\.com/hc/en-us/articles/[^\n]*$",
+        "",
+        answer,
+        flags=re.IGNORECASE,
+    ).strip()
+    citation_block = "\n".join(f"Article URL: {u}" for u in unique_urls)
+    return f"{trimmed}\n\n{citation_block}"
 
 
 def main() -> None:
