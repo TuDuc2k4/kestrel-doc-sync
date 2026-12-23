@@ -509,7 +509,11 @@ def main() -> None:
                 if not question:
                     self._send_json(HTTPStatus.BAD_REQUEST, {"error": "Question is required"})
                     return
-                answer = ask_optibot(question, settings=settings)
+                answer = ask_optibot(
+                    question,
+                    settings=settings,
+                    store_name=cached_info["store_name"],
+                )
                 self._send_json(HTTPStatus.OK, {"answer": answer})
             except Exception as exc:
                 self._send_json(HTTPStatus.INTERNAL_SERVER_ERROR, {"error": str(exc)})
