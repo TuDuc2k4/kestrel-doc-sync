@@ -1,0 +1,302 @@
+{
+  "last_sync": {
+    "store_name": "fileSearchStores/optibotknowledgebase-4rt54fg9b2gg",
+    "store_display_name": "optibot-knowledge-base",
+    "total_scraped": 40,
+    "added": 0,
+    "updated": 0,
+    "skipped": 40,
+    "files_embedded": 0,
+    "chunks_embedded": 0,
+    "total_remote_files": 40,
+    "total_remote_chunks": 87,
+    "timestamp_utc": "2026-12-23T04:08:04.033010+00:00"
+  },
+  "chunking_strategy": {
+    "algorithm": "markdown_section_context_plus_whitespace_token_window",
+    "max_tokens_per_chunk": 500,
+    "max_overlap_tokens": 50
+  },
+  "articles": {
+    "360061576673": {
+      "title": "Advanced: Enforce SSO login for your account",
+      "slug": "advanced-enforce-sso-login-for-your-account",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/360061576673-Advanced-Enforce-SSO-login-for-your-account",
+      "updated_at": "2026-12-17T20:43:50Z",
+      "content_hash": "965348b0783f608aefb5025297dd29bace1d138c5fd3caa7b6e61eb394d627ed"
+    },
+    "360046356113": {
+      "title": "Advanced Security: Managing User Roles",
+      "slug": "advanced-security-managing-user-roles",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/360046356113-Advanced-Security-Managing-User-Roles",
+      "updated_at": "2026-12-18T17:07:20Z",
+      "content_hash": "e84ac0c181d362a5595a440946e20930c32d402d923ea5323f27d5e23da1c1b2"
+    },
+    "360016375153": {
+      "title": "Assign content to your screens",
+      "slug": "assign-content-to-your-screens",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/360016375153-Assign-content-to-your-screens",
+      "updated_at": "2026-12-17T20:43:46Z",
+      "content_hash": "18a4ee10bfb48f16530029266a677d0128867eac5bc36b844d3191727b11f198"
+    },
+    "15268811715347": {
+      "title": "Cannot find the OptiSigns app on Your Samsung Smart TV",
+      "slug": "cannot-find-the-optisigns-app-on-your-samsung-smart-tv",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/15268811715347-Cannot-find-the-OptiSigns-app-on-Your-Samsung-Smart-TV",
+      "updated_at": "2026-12-17T20:43:41Z",
+      "content_hash": "4bf50cc848a9de05e1feaa67ed8e38abd8aa8a881a9391d47e2459bc4e9fbab0"
+    },
+    "4414553099667": {
+      "title": "GraphQL API Tutorial: Pair and Assign Content to Screen",
+      "slug": "graphql-api-tutorial-pair-and-assign-content-to-screen",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/4414553099667-GraphQL-API-Tutorial-Pair-and-Assign-Content-to-Screen",
+      "updated_at": "2026-12-18T17:38:45Z",
+      "content_hash": "c1c3a689705c392e5947ca6fcf2c9848bd3b60c237bb4cc393f2967c4b3478ba"
+    },
+    "39080869746067": {
+      "title": "Handle OAuth Authentication using API Gateway Pre-request Configuration",
+      "slug": "handle-oauth-authentication-using-api-gateway-pre-request-configuration",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/39080869746067-Handle-OAuth-Authentication-using-API-Gateway-Pre-request-Configuration",
+      "updated_at": "2026-11-25T16:53:06Z",
+      "content_hash": "3dd93ec7667f3d69ac0d56a3f1add0fc057b26fa20e5154d565124a38bff95c4"
+    },
+    "7592123111699": {
+      "title": "Host your HTML/JS or Create your own Web App with Hosted Website",
+      "slug": "host-your-html-js-or-create-your-own-web-app-with-hosted-website",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/7592123111699-Host-your-HTML-JS-or-Create-your-own-Web-App-with-Hosted-Website",
+      "updated_at": "2026-12-17T20:43:37Z",
+      "content_hash": "a140a20250fda85fe443612a04a1e53fa7f319a4deb1fb7917f31c1d86fec08f"
+    },
+    "360056655633": {
+      "title": "How to Change Time Zone on Your Raspberry Pi device",
+      "slug": "how-to-change-time-zone-on-your-raspberry-pi-device",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/360056655633-How-to-Change-Time-Zone-on-Your-Raspberry-Pi-device",
+      "updated_at": "2026-12-17T20:43:49Z",
+      "content_hash": "ea34ecec4a04a89ce980dcd21dfaff3478c4308c2f37f3abb24f5b0aa6f29e6d"
+    },
+    "18381542133779": {
+      "title": "How to Configure Multi-Factor Authentication with your OptiSigns account.",
+      "slug": "how-to-configure-multi-factor-authentication-with-your-optisigns-account",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/18381542133779-How-to-Configure-Multi-Factor-Authentication-with-your-OptiSigns-account",
+      "updated_at": "2026-12-17T20:43:42Z",
+      "content_hash": "5e6c7114b5cb183c48aa108fc677582658580ba9b40415efdc6b9756d6b7bfff"
+    },
+    "29232460955539": {
+      "title": "How to Create an Attract Screen for Your Kiosk",
+      "slug": "how-to-create-an-attract-screen-for-your-kiosk",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/29232460955539-How-to-Create-an-Attract-Screen-for-Your-Kiosk",
+      "updated_at": "2026-12-17T20:43:45Z",
+      "content_hash": "d713da1558487506501135c9273ba42dd9219a7f66aa7c89e2ae2088353c607f"
+    },
+    "360026559573": {
+      "title": "How to Create and Use the Split Screen App",
+      "slug": "how-to-create-and-use-the-split-screen-app",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/360026559573-How-to-Create-and-Use-the-Split-Screen-App",
+      "updated_at": "2026-12-10T22:25:30Z",
+      "content_hash": "9fe6df7d86a1629ff3a222f5d50e538ebecbe1376b3c7280d0722b1e8472d6bc"
+    },
+    "28295104605843": {
+      "title": "How to Create & Use Playlists",
+      "slug": "how-to-create-use-playlists",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/28295104605843-How-to-Create-Use-Playlists",
+      "updated_at": "2026-12-15T17:49:16Z",
+      "content_hash": "a6082e9f8b3c982191e9b164f2058526dda918ac07567bf7da01bc87e4d78730"
+    },
+    "4404608957075": {
+      "title": "How to Delete Your Account from OptiSigns",
+      "slug": "how-to-delete-your-account-from-optisigns",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/4404608957075-How-to-Delete-Your-Account-from-OptiSigns",
+      "updated_at": "2026-12-17T20:44:07Z",
+      "content_hash": "68ce8d8865b67d0fdd01b227c8acfb356ebd8e661852c412900826420bd6cad3"
+    },
+    "1500008008981": {
+      "title": "How to enable SSH for your Raspberry Pi",
+      "slug": "how-to-enable-ssh-for-your-raspberry-pi",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/1500008008981-How-to-enable-SSH-for-your-Raspberry-Pi",
+      "updated_at": "2026-12-17T20:43:39Z",
+      "content_hash": "267ff4507673c6497e2c69dffb7cdcd2cc86cb51eac163867ad368d5d1c30aad"
+    },
+    "4472060158355": {
+      "title": "How to get the list of playlists where the asset is used",
+      "slug": "how-to-get-the-list-of-playlists-where-the-asset-is-used",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/4472060158355-How-to-get-the-list-of-playlists-where-the-asset-is-used",
+      "updated_at": "2026-12-17T20:43:25Z",
+      "content_hash": "07e309020d6093e0e1a3ed20d45b20b390a48d96250fe391366d4b3b8a430d5b"
+    },
+    "8099928867475": {
+      "title": "How to get the MAC Address on your media player",
+      "slug": "how-to-get-the-mac-address-on-your-media-player",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/8099928867475-How-to-get-the-MAC-Address-on-your-media-player",
+      "updated_at": "2026-12-17T20:44:09Z",
+      "content_hash": "a28dfe15df409097287b24bc67aa15caa8a511f3416df199ab4a6af71c018960"
+    },
+    "360050855313": {
+      "title": "How to link Instagram Business or Creator Account to Facebook Account",
+      "slug": "how-to-link-instagram-business-or-creator-account-to-facebook-account",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/360050855313-How-to-link-Instagram-Business-or-Creator-Account-to-Facebook-Account",
+      "updated_at": "2026-12-17T20:43:20Z",
+      "content_hash": "f1fe98a3d34d7de47a356d339c2ff58cd17962dea6e7e312c4c7da5a3a9a3661"
+    },
+    "28295074995859": {
+      "title": "How to Manage and Edit Your Playlist Settings",
+      "slug": "how-to-manage-and-edit-your-playlist-settings",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/28295074995859-How-to-Manage-and-Edit-Your-Playlist-Settings",
+      "updated_at": "2026-12-23T01:43:13Z",
+      "content_hash": "e9e7b373d6e59c39423cee1527cd9f8afcd4d25297ed053360657fbb6fc7c986"
+    },
+    "4403015887763": {
+      "title": "How to Moderate Your Social Media Feeds",
+      "slug": "how-to-moderate-your-social-media-feeds",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/4403015887763-How-to-Moderate-Your-Social-Media-Feeds",
+      "updated_at": "2026-12-17T20:44:06Z",
+      "content_hash": "52a25e944cdfde7dd11942e00a1cb495d17cda286960724077dd9d349072d0f7"
+    },
+    "10159088954387": {
+      "title": "How to put Live TV on your screens with OptiSigns",
+      "slug": "how-to-put-live-tv-on-your-screens-with-optisigns",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/10159088954387-How-to-put-Live-TV-on-your-screens-with-OptiSigns",
+      "updated_at": "2026-12-17T20:43:37Z",
+      "content_hash": "32de4e1f1f9cf19ff4f34c076513b3b1e1525894b83e291c8ea86a0dc6a846fa"
+    },
+    "4404827608467": {
+      "title": "How to \"unpin\" OptiSigns app on your Managed Android Stick Player",
+      "slug": "how-to-unpin-optisigns-app-on-your-managed-android-stick-player",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/4404827608467-How-to-unpin-OptiSigns-app-on-your-Managed-Android-Stick-Player",
+      "updated_at": "2026-12-17T20:44:08Z",
+      "content_hash": "a6d4daff01e6200f1cfb8efd557d73de21b64de1cb668318b447083646077708"
+    },
+    "360063693093": {
+      "title": "How to use Approval Workflow feature",
+      "slug": "how-to-use-approval-workflow-feature",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/360063693093-How-to-use-Approval-Workflow-feature",
+      "updated_at": "2026-12-17T20:43:23Z",
+      "content_hash": "3f0cfa426cb8ca15904d6758ff7648bf86a78dc737698294625d7a6e5358d30d"
+    },
+    "6091289267475": {
+      "title": "How to Use the Matterport App",
+      "slug": "how-to-use-the-matterport-app",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/6091289267475-How-to-Use-the-Matterport-App",
+      "updated_at": "2026-12-18T19:38:29Z",
+      "content_hash": "50d81b6c9b5823a0f63cd1e5eab2cdd186e51be4e30b53484e9afcaeda227594"
+    },
+    "360046859534": {
+      "title": "How to Use the Twitch App",
+      "slug": "how-to-use-the-twitch-app",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/360046859534-How-to-Use-the-Twitch-App",
+      "updated_at": "2026-12-18T19:35:06Z",
+      "content_hash": "e783744ba4f06a59ffec738f6d3718a2fd0eae8bcedd6da23c774163f0aa3710"
+    },
+    "8369526604435": {
+      "title": "How to use the Video Stream app",
+      "slug": "how-to-use-the-video-stream-app",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/8369526604435-How-to-use-the-Video-Stream-app",
+      "updated_at": "2026-12-17T20:43:27Z",
+      "content_hash": "bf71f5a5347603ce8f878bcb4ef21612fb985eddb9c90d812924828c514b66a8"
+    },
+    "360049159814": {
+      "title": "How to Use the Walls.io App",
+      "slug": "how-to-use-the-walls-io-app",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/360049159814-How-to-Use-the-Walls-io-App",
+      "updated_at": "2026-12-18T19:33:22Z",
+      "content_hash": "752f0e132b331f00d7fa11a8a92568201bae33572a754647423203fd25145867"
+    },
+    "360059386254": {
+      "title": "How to Use the YouTube Playlist App with OptiSigns",
+      "slug": "how-to-use-the-youtube-playlist-app-with-optisigns",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/360059386254-How-to-Use-the-YouTube-Playlist-App-with-OptiSigns",
+      "updated_at": "2026-12-17T20:43:21Z",
+      "content_hash": "89544c36ef14ac99570da092096673bafd1ef8082d21cb70361a8fdd84cc343f"
+    },
+    "360060919453": {
+      "title": "How to Use the Zendesk App",
+      "slug": "how-to-use-the-zendesk-app",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/360060919453-How-to-Use-the-Zendesk-App",
+      "updated_at": "2026-12-18T19:36:50Z",
+      "content_hash": "6bc194b573c729623783d5474b647d7309c826263814eb75802108cb0c52d7a4"
+    },
+    "4408052029587": {
+      "title": "How to Use Weather Apps Based on Device Location",
+      "slug": "how-to-use-weather-apps-based-on-device-location",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/4408052029587-How-to-Use-Weather-Apps-Based-on-Device-Location",
+      "updated_at": "2026-12-17T20:43:24Z",
+      "content_hash": "e1667f3e713caac358d24c753af5d9dc3ae6c818d3384e93550951e3b623513d"
+    },
+    "360017964153": {
+      "title": "How to Use Weather Apps in OptiSigns",
+      "slug": "how-to-use-weather-apps-in-optisigns",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/360017964153-How-to-Use-Weather-Apps-in-OptiSigns",
+      "updated_at": "2026-11-25T18:01:07Z",
+      "content_hash": "6f16feb7042b9548d87dde9ba6492736a59d071f7543d84d2594334a501c0397"
+    },
+    "360060202914": {
+      "title": "How to use YouTube Channel with OptiSigns",
+      "slug": "how-to-use-youtube-channel-with-optisigns",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/360060202914-How-to-use-YouTube-Channel-with-OptiSigns",
+      "updated_at": "2026-11-25T18:06:45Z",
+      "content_hash": "1be383c336d91acfdc3c6b67bed6021ccd8687407ccd106e79e7088c9a2dad0c"
+    },
+    "1500002131621": {
+      "title": "How to use YouTube Live with OptiSigns",
+      "slug": "how-to-use-youtube-live-with-optisigns",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/1500002131621-How-to-use-YouTube-Live-with-OptiSigns",
+      "updated_at": "2026-11-25T18:06:30Z",
+      "content_hash": "1627f6a865015aff06527a66dd6e39c2e59bda339b1b1baaee49bf4d8bce829a"
+    },
+    "360051014713": {
+      "title": "How to Use YouTube with OptiSigns",
+      "slug": "how-to-use-youtube-with-optisigns",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/360051014713-How-to-Use-YouTube-with-OptiSigns",
+      "updated_at": "2026-11-25T18:07:32Z",
+      "content_hash": "ede1685b6d35ada35a8f01048d6ba3866a184db89ce2582ffbb47d785be63683"
+    },
+    "360016990233": {
+      "title": "Multi-users: Invite your team members to your account",
+      "slug": "multi-users-invite-your-team-members-to-your-account",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/360016990233-Multi-users-Invite-your-team-members-to-your-account",
+      "updated_at": "2026-12-17T20:43:49Z",
+      "content_hash": "b01fcebcf845590857723d43104347e3778ad9ef8b55795cc47fa071e9118d6f"
+    },
+    "18823504383891": {
+      "title": "OptiSigns - Getting Started Guide",
+      "slug": "optisigns-getting-started-guide",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide",
+      "updated_at": "2026-12-08T23:06:48Z",
+      "content_hash": "473fd84c827b7b7f644e291d9affc4f2ff22ce2d662e0b9efd82a4e3e20046d0"
+    },
+    "1500009937122": {
+      "title": "Resolve Autostart issues on your Android TV devices",
+      "slug": "resolve-autostart-issues-on-your-android-tv-devices",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/1500009937122-Resolve-Autostart-issues-on-your-Android-TV-devices",
+      "updated_at": "2026-12-17T20:43:40Z",
+      "content_hash": "4d36f9d3d118012ae2702d9c42cc3ef65d24c2580a5ab4e52056139b97400f2c"
+    },
+    "4403332894867": {
+      "title": "Setting Up Audit Logging",
+      "slug": "setting-up-audit-logging",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/4403332894867-Setting-Up-Audit-Logging",
+      "updated_at": "2026-12-17T20:44:06Z",
+      "content_hash": "510eb9b80c6b3948cf48c30989d39a799304bbd9e0bf047abed2ef62c54765f7"
+    },
+    "12947300131731": {
+      "title": "Show/Hide downloading status on your Player",
+      "slug": "show-hide-downloading-status-on-your-player",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/12947300131731-Show-Hide-downloading-status-on-your-Player",
+      "updated_at": "2026-12-17T20:43:38Z",
+      "content_hash": "511305b0e56b6cd052052c648e2f18cfe515420576cc3f9c6bc200f16c2e40df"
+    },
+    "20750060900883": {
+      "title": "Your Facebook Page Doesn't Show in The Dropdown List",
+      "slug": "your-facebook-page-doesn-t-show-in-the-dropdown-list",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/20750060900883-Your-Facebook-Page-Doesn-t-Show-in-The-Dropdown-List",
+      "updated_at": "2026-12-17T20:43:43Z",
+      "content_hash": "5fbaab9026f567d65ebbee5c211e743a58779e28a1f5d529f353264e316d27eb"
+    },
+    "42830652820115": {
+      "title": "Your Templates",
+      "slug": "your-templates",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/42830652820115-Your-Templates",
+      "updated_at": "2026-12-17T20:44:05Z",
+      "content_hash": "acdbcb987c06db2518f66de44f3f6d75a5942e86b0f1383031f07dde83ebc06a"
+    }
+  }
+}

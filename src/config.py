@@ -55,7 +55,7 @@ class Settings:
             output_dir=Path(os.getenv("OUTPUT_DIR", "data/articles")),
             manifest_path=Path(os.getenv("MANIFEST_PATH", "data/manifest.json")),
             gemini_api_key=api_key,
-            gemini_model=os.getenv("GEMINI_MODEL", "gemini-2.5-flash").strip(),
+            gemini_model=os.getenv("GEMINI_MODEL", "gemini-3.5-flash").strip(),
             vector_store_display_name=os.getenv(
                 "VECTOR_STORE_DISPLAY_NAME", "optibot-knowledge-base"
             ).strip(),
