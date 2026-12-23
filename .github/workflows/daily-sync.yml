@@ -1,0 +1,113 @@
+name: Daily Knowledge Base Sync
+
+on:
+  schedule:
+    # Runs once per day at 00:00 UTC
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  docker-daily-sync:
+    name: Build Dockerfile & Run Delta Sync
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build Docker image
+        run: docker build -t zephyr-kb-sync:latest .
+
+      - name: Run unit tests inside Docker container
+        run: docker run --rm zephyr-kb-sync:latest -m pytest -v
+
+      - name: Execute daily scraper-uploader job (`docker run -e API_KEY=... main.py`)
+        run: |
+          mkdir -p "${{ github.workspace }}/run_artefacts"
+          docker run --rm \
+            -e API_KEY="${{ secrets.API_KEY }}" \
+            -v "${{ github.workspace }}/run_artefacts:/app/data" \
+            zephyr-kb-sync:latest main.py
+
+      - name: Build public HTML report for Last Run Artefact
+        run: |
+          python3 - << 'EOF'
+          import html, json, pathlib
+          out_dir = pathlib.Path("public_report")
+          out_dir.mkdir(exist_ok=True)
+          run_json_path = pathlib.Path("run_artefacts/last_run.json")
+          run_log_path = pathlib.Path("run_artefacts/last_run.log")
+
+          run_json = run_json_path.read_text(encoding="utf-8") if run_json_path.exists() else "{}"
+          run_log = run_log_path.read_text(encoding="utf-8") if run_log_path.exists() else "No log found."
+          data = json.loads(run_json)
+          counts = data.get("counts", {})
+
+          page = f"""<!DOCTYPE html>
+          <html lang="en">
+          <head>
+            <meta charset="UTF-8" />
+            <title>Daily Sync Job — Last Run Artefact & Logs</title>
+            <style>
+              body {{ font-family: system-ui, -apple-system, sans-serif; max-width: 960px; margin: 32px auto; padding: 0 20px; background: #0f172a; color: #e2e8f0; }}
+              h1 {{ font-size: 22px; color: #38bdf8; }}
+              .cards {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 20px 0; }}
+              .card {{ background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 14px; }}
+              .label {{ font-size: 12px; color: #94a3b8; text-transform: uppercase; }}
+              .val {{ font-size: 26px; font-weight: 700; margin-top: 4px; color: #34d399; }}
+              pre {{ background: #020617; border: 1px solid #334155; border-radius: 10px; padding: 16px; overflow-x: auto; font-size: 13px; line-height: 1.5; color: #cbd5e1; }}
+            </style>
+          </head>
+          <body>
+            <h1>Daily Scraper-Uploader Job — Latest Run Artefact</h1>
+            <p>Finished UTC: <strong>{html.escape(str(data.get("finished_at_utc", "N/A")))}</strong> &nbsp;|&nbsp; Status: <strong>{html.escape(str(data.get("status", "unknown")).upper())}</strong></p>
+            <div class="cards">
+              <div class="card"><div class="label">Added</div><div class="val">{counts.get("added", 0)}</div></div>
+              <div class="card"><div class="label">Updated</div><div class="val">{counts.get("updated", 0)}</div></div>
+              <div class="card"><div class="label">Skipped</div><div class="val">{counts.get("skipped", 0)}</div></div>
+              <div class="card"><div class="label">Embedded (Run)</div><div class="val">{counts.get("files_embedded", 0)} / {counts.get("chunks_embedded", 0)}c</div></div>
+              <div class="card"><div class="label">Store Total</div><div class="val">{counts.get("total_remote_files", 0)} / {counts.get("total_remote_chunks", 0)}c</div></div>
+            </div>
+            <h2>Execution Stdout Log (last_run.log)</h2>
+            <pre>{html.escape(run_log)}</pre>
+            <h2>Structured Artefact (last_run.json)</h2>
+            <pre>{html.escape(run_json)}</pre>
+          </body>
+          </html>"""
+          (out_dir / "index.html").write_text(page, encoding="utf-8")
+          if run_json_path.exists():
+              (out_dir / "last_run.json").write_text(run_json, encoding="utf-8")
+          if run_log_path.exists():
+              (out_dir / "last_run.log").write_text(run_log, encoding="utf-8")
+          EOF
+
+      - name: Upload last-run job artefact
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-sync-last-run-artefact
+          path: |
+            run_artefacts/last_run.json
+            run_artefacts/last_run.log
+          retention-days: 30
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public_report
+
+  publish-log-dashboard:
+    name: Publish Public Last-Run Artefact Page
+    needs: docker-daily-sync
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
