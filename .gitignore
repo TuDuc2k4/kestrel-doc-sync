@@ -14,5 +14,6 @@ env/
 *.egg-info/
 
 # Runtime state & logs (keep sample/artifacts clean)
+*.log
 .DS_Store
 Thumbs.db

@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-23T04:38:33.140154+00:00",
+  "finished_at_utc": "2026-12-23T04:38:40.943475+00:00",
+  "counts": {
+    "scraped": 40,
+    "added": 0,
+    "updated": 0,
+    "skipped": 40,
+    "files_embedded": 0,
+    "chunks_embedded": 0,
+    "total_remote_files": 40,
+    "total_remote_chunks": 87
+  },
+  "vector_store": {
+    "name": "fileSearchStores/optibotknowledgebase-4rt54fg9b2gg",
+    "display_name": "optibot-knowledge-base"
+  }
+}
